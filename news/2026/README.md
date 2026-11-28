@@ -22,3 +22,4 @@
 | 2026.11.25 | `Policy` | [[2026 보안 이슈 결산-4] CISO는 총알받이? '처벌 만능주의' 논란](/news/2026/11/ciso_punishment_paradox_resilience.md) | 보안뉴스 | CISO, 처벌 만능주의, 규제의 역설, 사이버 회복탄력성 |
 | 2026.11.26 | `Vuln` | [인증 없이 루트 권한 탈취... 리눅스 'NFS2ROOT' 제로클릭 경보](/news/2026/11/linux_nfs2root_zeroclick.md) | 보안뉴스 | NFS2ROOT, CVE-2026-99362, 리눅스 커널, nfsd, 제로클릭 |
 | 2026.11.27 | `Malware` | [새로 산 폰에 이미 들어 있었다... 펌웨어 악성코드 '키나두', 10개월 새 22만 대 감염](/news/2026/11/android_firmware_malware_keenadu.md) | 보안뉴스 | 키나두(Keenadu), 트리아다(Triada), 펌웨어 악성코드, 공급망 보안 |
+| 2026.11.28 | `Malware` | [검색해서 받은 파일이 미끼였다... '오캠' 위장 설치 파일로 원격 조종 악성코드 심기 시도](/news/2026/11/ocam_decoy_silver_fox_gh0strat.md) | 보안뉴스 | 오캠(oCam), 실버폭스(Silver Fox), 고스트랫(Gh0stRAT), DLL 사이드 로딩 |
