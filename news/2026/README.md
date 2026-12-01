@@ -25,3 +25,5 @@
 | 2026.11.28 | `Malware` | [검색해서 받은 파일이 미끼였다... '오캠' 위장 설치 파일로 원격 조종 악성코드 심기 시도](/news/2026/11/ocam_decoy_silver_fox_gh0strat.md) | 보안뉴스 | 오캠(oCam), 실버폭스(Silver Fox), 고스트랫(Gh0stRAT), DLL 사이드 로딩 |
 | 2026.11.29 | `Trend` | [아마존 CTO 2027년 전망, 사후 패치·감사 시대 종말 경고](/news/2026/11/amazon_cto_2027_tech_predictions_security.md) | 보안뉴스 | 버너 보겔스, 적대적 테스트, 디지털 주권, 뇌 모방 컴퓨팅, AI 에이전트 |
 | 2026.11.30 | `Incident` | [2단계 인증 켰는데도 기기 접속... 비밀번호 관리 프로그램 피클라우드 패스 공격받아](/news/2026/11/pcloud_pass_breach_email_leak.md) | 보안뉴스 | 피클라우드 패스(pCloud Pass), 2단계 인증, 이메일 유출, 영지식 암호화 |
+| **12월** | | | |
+| 2026.12.01 | `Trend` | [AI 에이전트 시대, 사람 밖으로 번진 공격 표면... '비인간 신원(NHI)' 통제가 답이다](/news/2026/12/ai_agent_nhi_security_strategy.md) | 보안뉴스 | 비인간 신원(NHI), AI 에이전트, 시크릿 관리, 적시 권한 부여(JIT), 복원력 |
