@@ -27,3 +27,4 @@
 | 2026.11.30 | `Incident` | [2단계 인증 켰는데도 기기 접속... 비밀번호 관리 프로그램 피클라우드 패스 공격받아](/news/2026/11/pcloud_pass_breach_email_leak.md) | 보안뉴스 | 피클라우드 패스(pCloud Pass), 2단계 인증, 이메일 유출, 영지식 암호화 |
 | **12월** | | | |
 | 2026.12.01 | `Trend` | [AI 에이전트 시대, 사람 밖으로 번진 공격 표면... '비인간 신원(NHI)' 통제가 답이다](/news/2026/12/ai_agent_nhi_security_strategy.md) | 보안뉴스 | 비인간 신원(NHI), AI 에이전트, 시크릿 관리, 적시 권한 부여(JIT), 복원력 |
+| 2026.12.02 | `Malware` | [인증 코드 만들어 주며 뒤로는 백도어... MS 스토어에 숨은 악성 앱 4개](/news/2026/12/ms_store_malicious_2fa_apps_backdoor.md) | 보안뉴스 | MS 스토어, 2단계 인증(2FA), 트로이목마, 백도어, 유닛42 |
