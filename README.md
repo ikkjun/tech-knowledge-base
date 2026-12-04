@@ -23,6 +23,12 @@ A personal archive of technical reading, system/security training, and engineeri
 | **Security** | 정보 보안 개론<br><sub>양대일 · 한빛아카데미</sub> | - | `Planned` | - |
 | **Security** | 네트워크 해킹과 보안<br><sub>홍성혁, 양대일 · 한빛아카데미</sub> | - | `Planned` | - |
 | **Security** | 정보 보안 개론과 실습 - 시스템 해킹과 보안<br><sub>양대일 · 한빛아카데미</sub> | - | `Planned` | - |
+| **Security** | 리얼월드 암호학<br><sub>데이비드 웡 저, 임지순 역 · 제이펍</sub> | - | `Planned` | - |
+| **Security** | 위협 인텔리전스와 데이터 기반 위협 사냥<br><sub>발렌티나 코스타-가스콘 저 · 에이콘출판</sub> | - | `Planned` | - |
+| **Security** | 웹 애플리케이션 보안<br><sub>앤드루 호프먼 저, 최용 역 · 한빛미디어</sub> | - | `Planned` | - |
+| **GenAI** | AI 엔지니어링<br><sub>칩 후옌 저, 변성윤 역 · 한빛미디어</sub> | - | `Planned` | - |
+| **Knowledge Graph** | 온톨로지 과학자를 위한 지식그래프<br><sub>딘 알레망, 제임스 헨들러, 파비엔 갠던 저 · 한빛아카데미</sub> | - | `Planned` | - |
+| **Thinking** | 생각에 관한 생각<br><sub>대니얼 카너먼 저, 이창신 역 · 김영사</sub> | - | `Planned` | - |
 
 ## Education
 
