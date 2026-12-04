@@ -29,3 +29,4 @@
 | 2026.12.01 | `Trend` | [AI 에이전트 시대, 사람 밖으로 번진 공격 표면... '비인간 신원(NHI)' 통제가 답이다](/news/2026/12/ai_agent_nhi_security_strategy.md) | 보안뉴스 | 비인간 신원(NHI), AI 에이전트, 시크릿 관리, 적시 권한 부여(JIT), 복원력 |
 | 2026.12.02 | `Malware` | [인증 코드 만들어 주며 뒤로는 백도어... MS 스토어에 숨은 악성 앱 4개](/news/2026/12/ms_store_malicious_2fa_apps_backdoor.md) | 보안뉴스 | MS 스토어, 2단계 인증(2FA), 트로이목마, 백도어, 유닛42 |
 | 2026.12.03 | `Incident` | [계정 하나 뚫린 '솔트웨어'... 고객사 AWS 키 유출 가능성](/news/2026/12/saltware_msp_aws_key_leak.md) | 보안뉴스 | 솔트웨어, 클라우드 MSP, AWS 액세스 키, 핏클라우드, 비인간 신원(NHI) |
+| 2026.12.04 | `Incident` | [“내 연봉·고민·건강 정보가 노출?”... '내 AI 비서', 안전한지 지금 확인해야 하는 이유](/news/2026/12/github_ai_assistant_vibe_coding_leak.md) | 보안뉴스 | 바이브코딩, AI 비서실, 피클(Pickle), 깃허브 공개 저장소, 개인정보 유출 |
