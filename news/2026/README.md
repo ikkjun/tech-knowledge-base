@@ -30,3 +30,4 @@
 | 2026.12.02 | `Malware` | [인증 코드 만들어 주며 뒤로는 백도어... MS 스토어에 숨은 악성 앱 4개](/news/2026/12/ms_store_malicious_2fa_apps_backdoor.md) | 보안뉴스 | MS 스토어, 2단계 인증(2FA), 트로이목마, 백도어, 유닛42 |
 | 2026.12.03 | `Incident` | [계정 하나 뚫린 '솔트웨어'... 고객사 AWS 키 유출 가능성](/news/2026/12/saltware_msp_aws_key_leak.md) | 보안뉴스 | 솔트웨어, 클라우드 MSP, AWS 액세스 키, 핏클라우드, 비인간 신원(NHI) |
 | 2026.12.04 | `Incident` | [“내 연봉·고민·건강 정보가 노출?”... '내 AI 비서', 안전한지 지금 확인해야 하는 이유](/news/2026/12/github_ai_assistant_vibe_coding_leak.md) | 보안뉴스 | 바이브코딩, AI 비서실, 피클(Pickle), 깃허브 공개 저장소, 개인정보 유출 |
+| 2026.12.05 | `Incident` | [[단독] 국내 언론사 4곳 악성 스크립트 감염... iOS 18 구버전 노렸다](/news/2026/12/korean_media_watering_hole_ios18.md) | 보안뉴스 | 워터링홀, iOS 18, 다크소드(DarkSword), 풀체인 익스플로잇, 공급망 침해 |
