@@ -51,3 +51,4 @@ A personal archive of technical reading, system/security training, and engineeri
 | 2026.12.05 | `Incident` | [[단독] 국내 언론사 4곳 악성 스크립트 감염... iOS 18 구버전 노렸다](/news/2026/12/korean_media_watering_hole_ios18.md) | 보안뉴스 | 워터링홀, iOS 18, 다크소드(DarkSword), 풀체인 익스플로잇, 공급망 침해 |
 | 2026.12.06 | `Policy` | [“프롬프트로 뚫리는 시대, 보안 시스템 새로 짜야”... 'AI 보안 주권' 해법 모색](/news/2026/12/ai_security_sovereignty_policy_forum.md) | 보안뉴스 | AI 보안 주권, 특파모, 하네스(Harness), AI 사이버 쉴드돔, 양자내성암호(PQC) |
 | 2026.12.07 | `Incident` | [설정 오류 엮어 순식간에 관리자 권한... FBI, AI 자동화 해킹 경보](/news/2026/12/fbi_ai_automated_hacking_artex_psa.md) | 보안뉴스 | FBI 공익 경보(PSA), AI 자동화 해킹, 아르텍스(ARTEX), 플레이라이트(Playwright), 단기 토큰 |
+| 2026.12.08 | `Incident` | [공장 멈춘 LG엔솔... “멀티클라우드 등 '집중화' 위험 재고해야"](/news/2026/12/lg_ensol_factory_halt_cloud_centralization.md) | 보안뉴스 | LG에너지솔루션, 사이버 회복력, 멀티클라우드, IT·OT 보안, 망연계 |
