@@ -53,3 +53,4 @@ A personal archive of technical reading, system/security training, and engineeri
 | 2026.12.07 | `Incident` | [설정 오류 엮어 순식간에 관리자 권한... FBI, AI 자동화 해킹 경보](/news/2026/12/fbi_ai_automated_hacking_artex_psa.md) | 보안뉴스 | FBI 공익 경보(PSA), AI 자동화 해킹, 아르텍스(ARTEX), 플레이라이트(Playwright), 단기 토큰 |
 | 2026.12.08 | `Incident` | [공장 멈춘 LG엔솔... “멀티클라우드 등 '집중화' 위험 재고해야"](/news/2026/12/lg_ensol_factory_halt_cloud_centralization.md) | 보안뉴스 | LG에너지솔루션, 사이버 회복력, 멀티클라우드, IT·OT 보안, 망연계 |
 | 2026.12.09 | `Trend` | [“유출은 끝이 아니라 시작”... 다크웹 시장서 탈취 데이터 지속 거래](/news/2026/12/darkweb_data_leak_recirculation_response.md) | 보안뉴스 | 다크웹, 스틸러 로그, ULP, 초기 침투 브로커(IAB), 공격 표면 관리(ASM) |
+| 2026.12.10 | `Vulnerability` | [패치 하루 만에 공격 시도 잇따라... 마이크로소프트 ASP.NET 결함 'NemesIIS' 노려](/news/2026/12/ms_aspnet_nemesiis_rce_cve_2026_142748.md) | 보안뉴스 | ASP.NET, NemesIIS, CVE-2026-142748, IIS, 원격 코드 실행(RCE) |
