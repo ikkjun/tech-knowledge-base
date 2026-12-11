@@ -54,3 +54,4 @@ A personal archive of technical reading, system/security training, and engineeri
 | 2026.12.08 | `Incident` | [공장 멈춘 LG엔솔... “멀티클라우드 등 '집중화' 위험 재고해야"](/news/2026/12/lg_ensol_factory_halt_cloud_centralization.md) | 보안뉴스 | LG에너지솔루션, 사이버 회복력, 멀티클라우드, IT·OT 보안, 망연계 |
 | 2026.12.09 | `Trend` | [“유출은 끝이 아니라 시작”... 다크웹 시장서 탈취 데이터 지속 거래](/news/2026/12/darkweb_data_leak_recirculation_response.md) | 보안뉴스 | 다크웹, 스틸러 로그, ULP, 초기 침투 브로커(IAB), 공격 표면 관리(ASM) |
 | 2026.12.10 | `Vulnerability` | [패치 하루 만에 공격 시도 잇따라... 마이크로소프트 ASP.NET 결함 'NemesIIS' 노려](/news/2026/12/ms_aspnet_nemesiis_rce_cve_2026_142748.md) | 보안뉴스 | ASP.NET, NemesIIS, CVE-2026-142748, IIS, 원격 코드 실행(RCE) |
+| 2026.12.11 | `Incident` | [파일 열자 원격 조종... 북한 해킹 조직 김수키, 일본 기관 PC에 애니데스크 실행](/news/2026/12/kimsuky_japan_anydesk_lnk_spearphishing.md) | 보안뉴스 | 김수키(Kimsuky), 애니데스크(AnyDesk), LNK 바로가기, 스피어피싱, JPCERT/CC |
